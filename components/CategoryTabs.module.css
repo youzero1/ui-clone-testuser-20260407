@@ -1,0 +1,45 @@
+.tabsContainer {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 20px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+}
+
+.tabsContainer::-webkit-scrollbar {
+  height: 0;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 14px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  color: #555;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: all 0.2s;
+}
+
+.tab:hover {
+  color: #e8552a;
+}
+
+.activeTab {
+  color: #e8552a;
+  border-bottom: 2px solid #e8552a;
+  font-weight: 600;
+}
+
+.tabIcon {
+  font-size: 14px;
+}
+
+.tabName {
+  font-size: 13px;
+}

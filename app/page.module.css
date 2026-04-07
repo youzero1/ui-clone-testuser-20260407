@@ -1,0 +1,78 @@
+.pageWrapper {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cornerTopLeft,
+.cornerTopRight,
+.cornerBottomLeft,
+.cornerBottomRight {
+  position: fixed;
+  width: 180px;
+  height: 180px;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.cornerTopLeft {
+  top: -20px;
+  left: -20px;
+  border-radius: 0 0 100% 0;
+}
+
+.cornerTopRight {
+  top: -20px;
+  right: -20px;
+  border-radius: 0 0 0 100%;
+}
+
+.cornerBottomLeft {
+  bottom: -20px;
+  left: -20px;
+  border-radius: 0 100% 0 0;
+}
+
+.cornerBottomRight {
+  bottom: -20px;
+  right: -20px;
+  border-radius: 100% 0 0 0;
+}
+
+.cornerCircle {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.appContainer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  background: #f7f7f7;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 3px solid #e8552a;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  min-height: 700px;
+}
+
+.mainContent {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  background: #f7f7f7;
+}
+
+@media (max-width: 900px) {
+  .appContainer {
+    flex-direction: column;
+  }
+}
